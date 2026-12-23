@@ -1,0 +1,6 @@
+{
+  "name": "Nino César • NC Produções - Agendas & Atendimento IA",
+  "description": "Landing page oficial para contratação e agendas do cantor e compositor gospel Nino César (NC Produções) com assessoria digital inteligente Nino AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
